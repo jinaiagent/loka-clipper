@@ -6,7 +6,7 @@
     "distDir": "../dist"
   },
   "package": {
-    "productName": "Loka Clipper",
+    "productName": "Jin Clipper",
     "version": "0.1.0"
   },
   "tauri": {
@@ -30,7 +30,7 @@
         "icons/icon.icns",
         "icons/icon.ico"
       ],
-      "identifier": "pro.lokaclip.desktop",
+      "identifier": "pro.jinclipper.desktop",
       "longDescription": "AI Auto Clipper - Find viral moments from long videos",
       "macOS": {
         "entitlements": null,
@@ -60,7 +60,7 @@
         "height": 720,
         "label": "main",
         "resizable": true,
-        "title": "Loka Clipper",
+        "title": "Jin Clipper",
         "width": 1100,
         "minWidth": 800,
         "minHeight": 600

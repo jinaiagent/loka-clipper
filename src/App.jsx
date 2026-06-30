@@ -77,7 +77,7 @@ function App() {
   return (
     <div className="app">
       <div className="header">
-        <h1>Loka Clipper</h1>
+        <h1>Jin Clipper</h1>
         <p>Clip video viral. Langsung dari laptop kamu.</p>
       </div>
 

@@ -1,8 +1,8 @@
 [package]
-name = "loka-clipper"
+name = "jin-clipper"
 version = "0.1.0"
 description = "AI Clipper Desktop"
-authors = ["Loka Clipper"]
+authors = ["Jin Clipper"]
 edition = "2021"
 
 [build-dependencies]

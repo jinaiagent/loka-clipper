@@ -1,12 +1,12 @@
 @echo off
 REM ============================================
-REM Loka Clipper - Windows Setup Script
+REM Jin Clipperper - Windows Setup Script
 REM Installs Python deps, ffmpeg, CUDA support
 REM ============================================
 
 echo.
 echo ====================================
-echo   LOKA CLIPPER - SETUP
+echo   JIN CLIPPER - SETUP
 echo ====================================
 echo.
 

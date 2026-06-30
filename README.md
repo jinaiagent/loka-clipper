@@ -1,4 +1,4 @@
-# Loka Clipper
+# Jin Clipper
 
 AI Auto Clipper Desktop — temukan momen viral dari video panjang.
 Render 100% lokal di laptop, tanpa upload ke cloud, tanpa watermark.
@@ -90,4 +90,4 @@ python pipeline.py --url "https://youtube.com/watch?v=xxx" ^
 ## Output
 
 Klip hasil ada di folder `output/` dalam App Data:
-`C:\Users\<nama>\AppData\Roaming\pro.lokaclip.desktop\output\`
+`C:\Users\<nama>\AppData\Roaming\pro.jinclipper.desktop\output\`

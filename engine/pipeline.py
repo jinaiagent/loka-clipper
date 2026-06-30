@@ -1,5 +1,5 @@
 """
-Main pipeline orchestrator for Loka Clipper.
+Main pipeline orchestrator for Jin Clipper.
 Ties together: download -> transcribe -> detect -> clip.
 """
 import os
@@ -119,7 +119,7 @@ def process_video(
 if __name__ == "__main__":
     import argparse
 
-    parser = argparse.ArgumentParser(description="Loka Clipper engine")
+    parser = argparse.ArgumentParser(description="Jin Clipper engine")
     parser.add_argument("--url", required=True, help="YouTube URL")
     parser.add_argument("--work-dir", required=True, help="Working directory")
     parser.add_argument("--output-dir", required=True, help="Output directory")
